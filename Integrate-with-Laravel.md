@@ -1,15 +1,26 @@
 Integrating Postmark with Laravel 5+ is incredibly easy:
 
-1. Install this package in your Laravel Project:
+##### 1. Install this package in your Laravel Project:
 
-`composer require wildbit/swiftmailer`
+```bash
+composer require wildbit/swiftmailer
+```
 
-2. Add your server token to your `config/services.php` file:
+##### 2. Add your server token to your `config/services.php` file:
 
-`'postmark' => '<YOUR_SERVER_TOKEN>',
+```php
+'postmark' => '<YOUR_SERVER_TOKEN>',
+```
 
-3. Update your application's MailProvider in your `config/app.php` file:
+##### 3. Update your application's MailProvider in your `config/app.php` file:
 
-Find this line `'Illuminate\Mail\MailServiceProvider',` and **replace** it with: `'Postmark\Adapters\LaravelMailProvider',`
+Find this line: 
+```php
+'Illuminate\Mail\MailServiceProvider',
+``` 
+And **replace** it with: 
+```php
+'Postmark\Adapters\LaravelMailProvider',
+```
 
 That's it! You've integrated Postmark into your Laravel Application.
