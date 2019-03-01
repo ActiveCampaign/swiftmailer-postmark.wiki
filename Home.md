@@ -1,1 +1,1 @@
-
+`wildbit/swiftmailer-postmark` is a swiftmailer transport that communicates with the Postmark API for sending.
